@@ -1,3 +1,5 @@
+![WEB DEV PRATICE project banner](docs/assets/banner.svg)
+
 # 🚀 WEB_DEV_PRATICE - Full Stack Development
 
 <p align="center">
