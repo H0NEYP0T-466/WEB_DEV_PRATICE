@@ -1,16 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">Web Dev Practice</title><desc id="desc">A dimensional neon code symbol floats within an illuminated orbital frame, inspired by the web development collection's holographic interface.</desc>
-<defs>
-<radialGradient id="night" cx=".74" cy=".52" r=".78"><stop stop-color="#252955"/><stop offset=".6" stop-color="#101c36"/><stop offset="1" stop-color="#070c1e"/></radialGradient>
-<radialGradient id="halo"><stop stop-color="#a771fa" stop-opacity=".32"/><stop offset="1" stop-color="#8c54ef" stop-opacity="0"/></radialGradient>
-<linearGradient id="code" x2=".7" y2="1"><stop stop-color="#e7ffff"/><stop offset=".28" stop-color="#76e7f5"/><stop offset=".66" stop-color="#6b92fd"/><stop offset="1" stop-color="#b28dff"/></linearGradient>
-<linearGradient id="orbit"><stop stop-color="#7c7cf6" stop-opacity=".14"/><stop offset=".5" stop-color="#7ee7f4"/><stop offset="1" stop-color="#d7b4ff" stop-opacity=".2"/></linearGradient>
-</defs>
-<rect width="1200" height="320" rx="20" fill="url(#night)"/><g transform="translate(886 157)">
-<ellipse rx="300" ry="150" fill="url(#halo)"/><g fill="none" stroke="url(#orbit)" stroke-width="2"><ellipse rx="255" ry="111" transform="rotate(-16)"/><ellipse rx="230" ry="95" transform="rotate(23)"/><ellipse rx="204" ry="122" transform="rotate(-38)"/></g>
-<g fill="#b4eaf8"><circle cx="-229" cy="58" r="4"/><circle cx="185" cy="-80" r="4"/><circle cx="-115" cy="-112" r="2.7"/><circle cx="234" cy="60" r="3.5"/><circle cx="52" cy="131" r="3"/><circle cx="-248" cy="-42" r="2"/><circle cx="180" cy="122" r="2"/></g>
-<g fill="none" stroke="#0b102a" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" transform="translate(7 9)"><path d="M-88-64L-162 0-88 64M88-64L162 0 88 64M35-85L-35 85"/></g>
-<g fill="none" stroke="url(#code)" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"><path d="M-88-64L-162 0-88 64M88-64L162 0 88 64M35-85L-35 85"/></g><g fill="none" stroke="#efffff" opacity=".55" stroke-width="3" stroke-linecap="round"><path d="M-91-70L-167-4M91-70L167-4M30-89L-40 80"/></g>
-</g>
-<g font-family="Arial,Helvetica,sans-serif" fill="#eff5ff"><text x="58" y="143" font-size="76" font-weight="bold" letter-spacing="-4">WEB DEV</text><text x="58" y="215" font-size="76" font-weight="bold" letter-spacing="-4" fill="#83e7ef">PRACTICE</text><text x="64" y="260" font-size="25" fill="#c1cde8">A full-stack project collection.</text></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>WEB_DEV_PRATICE</title><desc>A live chessboard beside its web editor.</desc>
+<defs><pattern id="b" width="48" height="48" patternUnits="userSpaceOnUse"><path fill="#e2e0ff" d="M0 0h48v48H0z"/><path fill="#8672d5" d="M0 0h24v24H0zM24 24h24v24H24z"/></pattern></defs>
+<path fill="#211b39" d="M0 0h1200v300H0z"/>
+<g font-family="monospace">
+<text x="39" y="143" font-size="65" font-weight="bold" fill="#faf3ff">WEB_DEV_PRATICE</text>
+<text x="43" y="209" font-size="31" fill="#b7aaff">Full-stack web projects</text>
+<rect x="685" y="24" width="466" height="252" rx="13" fill="#393056"/>
+<path stroke="#fbac78" stroke-width="10" stroke-linecap="round" d="M709 46h1m19 0h1m19 0h1"/>
+<path stroke="#b7aaff" stroke-width="9" d="M715 95h86m-56 29h132m-132 29h88m-88 29h120m-150 29h64"/>
+<path stroke="#5fe2bc" stroke-width="9" d="M810 95h60m-72 116h48"/>
+<g transform="translate(935 64)"><rect width="192" height="192" fill="url(#b)"/>
+<path fill="#211b39" d="M125 41l5-10a6 6 0 1 1 4 0l5 10z"/>
+<path fill="#fff" stroke="#211b39" stroke-width="2" d="M101 113l5-10a6 6 0 1 1 4 0l5 10z"/>
+</g></g></svg>
